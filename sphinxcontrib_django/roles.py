@@ -9,6 +9,7 @@ Django:
 * ``:templatetag:``, e.g. ``:templatetag:`block``` renders as :templatetag:`block`
 * ``:templatefilter:``, e.g. ``:templatefilter:`add``` renders as :templatefilter:`add`
 * ``:fieldlookup:``, e.g. ``:fieldlookup:`equals``` renders as :fieldlookup:`equals`
+* ``:cli:``, e.g. ``:cli:`collectstatic``` for Django management commands
 
 Sphinx:
 
@@ -105,6 +106,7 @@ def setup(app: sphinx.application.Sphinx) -> ExtensionMetadata:
         "templatefilter",
         "fieldlookup",
         "django-admin",
+        "cli",
     ]
     # Allow intersphinx mappings to custom Sphinx roles
     sphinx_crossref_types = ["event", "confval"]

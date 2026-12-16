@@ -50,3 +50,13 @@ def test_model_role_unknown_model(
         if record.name == "sphinxcontrib_django.roles"
     ]
     assert any("unknown_app.UnknownModel" in message for message in warnings)
+
+
+@pytest.mark.sphinx("html", testroot="cli-role")
+def test_cli_role_resolves_intersphinx(app: SphinxTestApp) -> None:
+    app.build()
+    html = (app.outdir / "index.html").read_text(encoding="utf-8")
+    assert (
+        'href="https://docs.djangoproject.com/en/6.2/ref/contrib/staticfiles/#cli-collectstatic"'
+        in html
+    )

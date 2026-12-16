@@ -45,7 +45,7 @@ Improvements for the output of Sphinx's autodoc for Django classes:
 * List the URL paths under which a view function is reachable
 * Fix intersphinx mappings to Django modules
 * Custom text roles to cross-reference the documentations of Django (``:setting:``,
-  ``:templatetag:``, ``:templatefilter:``, ``:fieldlookup:``, ``:django-admin:``) and Sphinx (``:event:``,
+  ``:templatetag:``, ``:templatefilter:``, ``:fieldlookup:``, ``:django-admin:``, ``:cli:``) and Sphinx (``:event:``,
   ``:confval:``)
 * Cross-reference Django models by their app label with ``:py:model:``, e.g.
   ``:py:model:`auth.User``` — the same notation used by Django's admindocs

@@ -1,0 +1,4 @@
+Test
+====
+
+:cli:`collectstatic`
